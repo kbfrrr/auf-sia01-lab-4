@@ -127,6 +127,24 @@
                     </li>
                 </ul>
             </li>
+            <li>
+                <a href="javascript:;" data-toggle="collapse" data-target="#products-dropdown">
+                    <i class="fa fa-fw fa-arrows-v"></i>Products<i class="fa fa-fw fa-caret-down"></i>
+                </a>
+                <ul id="products-dropdown" class="collapse">
+                    <li>
+                        <a href="products.php?source=add_product">Add Product</a>
+                    </li>
+                    <li>
+                        <a href="products.php">View Products</a>
+                    </li>
+                </ul>
+            </li>
+                    <li>
+                        <a href="orders.php?source=view_all_orders">
+                            <i class="fa fa-fw fa-shopping-cart"></i> Orders</a>
+                    </li>
+                    
         </ul>
     </div>
     <!-- /.navbar-collapse -->

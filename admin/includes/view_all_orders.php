@@ -13,6 +13,7 @@ include "./includes/ecommerce/Product.php";
             <th>Total Amount</th>
             <th>Order Date</th>
             <th>Status</th>
+            <th>Action</th>
         </tr>
     </thead>
     <tbody>
@@ -28,13 +29,18 @@ include "./includes/ecommerce/Product.php";
             $order_date = $row['order_date'];
             $status = $row['status'];
 
-            echo "<tr>
-                    <td>$order_id</td>
-                    <td>$user_id : $customer</td>
-                    <td>$total_amount</td>
-                    <td>$order_date</td>
-                    <td>$status</td>
-                </tr>";
+echo "<tr>
+        <td>$order_id</td>
+        <td>$user_id : $customer</td>
+        <td>$total_amount</td>
+        <td>$order_date</td>
+        <td>$status</td>
+        <td>
+                    <a href='orders.php?source=view_order&o_id=$order_id' class='btn btn-xs btn-primary'>
+                        View Details
+                    </a>
+                  </td>;
+    </tr>";
         }
         ?>
     </tbody>
